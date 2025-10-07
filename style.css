@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --blue-100-color: hsl(225, 100%, 94%);
+    --blue-700-color: hsl(245, 75%, 52%);
+    --blue-50-color: hsl(225, 100%, 98%);
+    --gray-600-color: hsl(224, 23%, 55%);
+    --blue-950-color: hsl(223, 47%, 23%);
+}
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Red Hat Display", sans-serif;
+    min-height: 100vh;
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: var(--blue-100-color);
+    position: relative;
+}
+
+#container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 450px;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    /* display: flex;
+    flex-direction: column; */
+}
+
+#container .hero {
+    width: 450px;
+    align-items: center;
+}
+
+#container .content {
+    padding: 7%;
+    text-align: center;
+}
+
+
+#container .content .order {
+    color: var(--blue-950-color);
+    font-weight: 900;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#container .content .text {
+    color: var(--gray-600-color);
+    margin: 0 20px 20px;
+}
+
+#container .content .box {
+    background-color: var(--blue-50-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+#container .content .box .box-left {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-content: space-between;
+}
+
+#container .content .box .box-left h4 {
+    color: var(--blue-950-color);
+    padding-bottom: 5px;
+    font-weight: 900;
+}
+
+#container .content .box .box-left p {
+    color: var(--gray-600-color);
+}
+
+#container .content .box .box-right {
+    font-weight: 600;
+}
+
+#container .content .box .box-right a {
+    color: var(--blue-700-color);
+    text-decoration: underline;
+}
+
+#container .content .payment {
+    display: block;
+    margin: 20px 0;
+    background-color: var(--blue-700-color);
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 20px 10px rgba(0, 0, 0, 0.1);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+#container .content .payment:hover {
+    color: var(--blue-700-color);
+    background-color: var(--blue-50-color);
+} 
+
+#container .content .cancel {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gray-600-color);
+}
+
+#container .content .cancel:hover {
+    color: var(--blue-700-color);
+}
+
+.attribution {
+    flex-direction: column;
+    min-height: 100vh;
+    align-content: flex-end;
+    padding-bottom: 20px;
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        background-image: url(./images/pattern-background-mobile.svg);
+    }
+
+    #container {
+        width: 340px;
+        height: 500px;
+    }
+
+    #container .hero {
+        transform: scale(0.8);
+        transform-origin: left top;
+        height: 140px;
+    }
+
+    #container .content {
+        align-items: center;
+    }
+
+    #container .content .order {
+        /* font-weight: 600; */
+        font-size: 20px;
+        margin: 10px;
+    }
+
+    #container .content .text {
+        font-size: 17px;
+        margin: 0 10px 15px;
+    }
+
+    #container .content .box {
+        padding: 10px;
+    }
+
+    #container .content .box .box-left {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #container .content .box .box-left .icon {
+        width: 70px;
+
+    }
+
+    #container .content .box .box-left h4 {
+        font-size: 14px;
+    }
+
+    #container .content .box .box-left img {
+        padding-right: 20px;
+    }
+
+    #container .content .payment {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    #container .content .cancel {
+        font-size: 20px;
+    }
+
+    .attribution {
+    padding-bottom: 10px;
+}
+}
